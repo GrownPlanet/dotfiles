@@ -61,12 +61,12 @@ function Notes()
     vim.keymap.set("n", "k", "gk", { buffer = true })
 
     vim.keymap.set("n", "<leader>nd", "<cmd>lua DailyJournal()<cr>", { buffer = true })
-    vim.keymap.set("n", "<leader>ncp", "<cmd>lua ExportPDF()<cr>", { buffer = true })
-    vim.keymap.set("n", "<leader>nch", "<cmd>lua ExportHTML()<cr>", { buffer = true })
+    vim.keymap.set("n", "<leader>nep", "<cmd>lua ExportPDF()<cr>", { buffer = true })
+    vim.keymap.set("n", "<leader>neh", "<cmd>lua ExportHTML()<cr>", { buffer = true })
     vim.keymap.set("n", "<leader>i", "<cmd>lua pasteImage()<cr>", { buffer = true })
 end
 
 vim.api.nvim_create_autocmd("FileType", {
-    pattern = { "markdown", "tex" },
+    pattern = { "markdown", "tex", "typst" },
     callback = Notes
 })

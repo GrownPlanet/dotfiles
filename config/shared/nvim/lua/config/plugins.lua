@@ -6,7 +6,6 @@ vim.pack.add({
     "https://github.com/neovim/nvim-lspconfig", -- lsp configs
     "https://github.com/MeanderingProgrammer/render-markdown.nvim", -- markdown
     "https://github.com/nvim-treesitter/nvim-treesitter", -- treesitter
-    -- "https://github.com/bullets-vim/bullets.vim", -- better bullet lists
 })
 
 local pick = require("mini.pick")

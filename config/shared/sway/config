@@ -65,6 +65,7 @@ seat * xcursor_theme Bibata-Modern-Classic 20
 # Start a terminal or browser
 bindsym $mod+Return exec $term
 bindsym $mod+i exec $browser
+bindsym $mod+n exec emacs
 
 # program launcher
 bindsym $mod+d exec $menu
