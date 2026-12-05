@@ -5,52 +5,28 @@
       "src": "https://github.com/saghen/blink.cmp",
       "version": "1.0.0 - 2.0.0"
     },
-    "bullets.vim": {
-      "rev": "81570b98ca44b4100b3ddcf8d9ca74b9a9b0c884",
-      "src": "https://github.com/bullets-vim/bullets.vim"
-    },
-    "leap.nvim": {
-      "rev": "d7f8ee64155b7790188f17a993390f32577cfb81",
-      "src": "https://codeberg.org/andyg/leap.nvim"
-    },
-    "markview.nvim": {
-      "rev": "a6dbc5a4a4828b474c81fbcec11546cbd9000e3b",
-      "src": "https://github.com/OXY2DEV/markview.nvim"
-    },
-    "mason.nvim": {
-      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
-      "src": "https://github.com/mason-org/mason.nvim"
-    },
     "mini.pick": {
-      "rev": "04e73ab07222508361095bb6e27621b315e6b9f1",
+      "rev": "da1e0a2ffc88e25a69261624668f11b48268146b",
       "src": "https://github.com/nvim-mini/mini.pick"
     },
-    "neorg": {
-      "rev": "6fda795b0108c92840fd32db6d5dd54e7f997fa8",
-      "src": "https://github.com/nvim-neorg/neorg"
-    },
     "nvim-autopairs": {
-      "rev": "7b9923abad60b903ece7c52940e1321d39eccc79",
+      "rev": "3172f40c16563db871a58f20d205c710ad782311",
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-lspconfig": {
-      "rev": "1c0d8f70dbc8827263eedc3cf7021ceba0f68689",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
-    "nvim-parinfer": {
-      "rev": "3968e669d9f02589aa311d33cb475b16b27c5fbb",
-      "src": "https://github.com/gpanders/nvim-parinfer"
-    },
     "nvim-treesitter": {
-      "rev": "7b6cc8949f9999c5ed91436cbe24aa5f99c42025",
+      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "rev": "bc9c9bdc12702dc85e12b8d1475d0099488ef470",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "f422cb5c6855f150e2ddcfaf44e7157b98b34f6a",
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     }
   }
